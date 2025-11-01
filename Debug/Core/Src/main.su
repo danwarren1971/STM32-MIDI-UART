@@ -1,0 +1,9 @@
+../Core/Src/main.c:77:6:SendString	16	static
+../Core/Src/main.c:88:5:main	16	static
+../Core/Src/main.c:157:6:SystemClock_Config	96	static
+../Core/Src/main.c:202:13:MX_TIM3_Init	48	static
+../Core/Src/main.c:251:13:MX_USART1_UART_Init	8	static
+../Core/Src/main.c:286:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:319:13:MX_DMA_Init	16	static
+../Core/Src/main.c:337:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:378:6:Error_Handler	8	static,ignoring_inline_asm

@@ -1,0 +1,147 @@
+[
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/main.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/main.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/main.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/midi.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/midi.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/midi.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/gpio.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/gpio.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/gpio.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/dma.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/dma.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/dma.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/tim.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/tim.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/tim.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/usart.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/usart.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/usart.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/stm32f0xx_it.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/stm32f0xx_it.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/stm32f0xx_it.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/stm32f0xx_hal_msp.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/stm32f0xx_hal_msp.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/stm32f0xx_hal_msp.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/sysmem.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/sysmem.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/sysmem.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/UART_MIDI.dir/Core/Src/syscalls.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/syscalls.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/syscalls.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -x assembler-with-cpp -MMD -MP -g -o CMakeFiles/UART_MIDI.dir/startup_stm32f030x8.s.obj -c /home/dan/STM32PROJECTS/UART_MIDI/startup_stm32f030x8.s",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/startup_stm32f030x8.s"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f0xx.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Core/Src/system_stm32f0xx.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Core/Src/system_stm32f0xx.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim_ex.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim_ex.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_tim_ex.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_rcc_ex.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_i2c_ex.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_gpio.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_dma.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_cortex.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_pwr_ex.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_flash_ex.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_exti.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart.c"
+},
+{
+  "directory": "/home/dan/STM32PROJECTS/UART_MIDI/build",
+  "command": "/usr/bin/arm-none-eabi-gcc -DDEBUG -DSTM32F030x8 -DUSE_HAL_DRIVER -I/home/dan/STM32PROJECTS/UART_MIDI/Core/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Device/ST/STM32F0xx/Include -I/home/dan/STM32PROJECTS/UART_MIDI/Drivers/CMSIS/Include  -mcpu=cortex-m0  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c.obj -c /home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c",
+  "file": "/home/dan/STM32PROJECTS/UART_MIDI/Drivers/STM32F0xx_HAL_Driver/Src/stm32f0xx_hal_uart_ex.c"
+}
+]

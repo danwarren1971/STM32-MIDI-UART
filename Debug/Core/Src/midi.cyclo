@@ -1,0 +1,4 @@
+../Core/Src/midi.c:21:6:MIDI_ProcessByte	10
+../Core/Src/midi.c:49:6:MIDI_HandleNoteOn	1
+../Core/Src/midi.c:56:6:MIDI_HandleNoteOff	1
+../Core/Src/midi.c:63:6:MIDI_HandleOtherMessage	1

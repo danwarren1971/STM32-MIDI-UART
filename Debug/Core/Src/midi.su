@@ -1,0 +1,4 @@
+../Core/Src/midi.c:21:6:MIDI_ProcessByte	32	static
+../Core/Src/midi.c:49:6:MIDI_HandleNoteOn	96	static
+../Core/Src/midi.c:56:6:MIDI_HandleNoteOff	96	static
+../Core/Src/midi.c:63:6:MIDI_HandleOtherMessage	96	static
